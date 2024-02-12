@@ -1,0 +1,1 @@
+![bye](C:\Users\jelis\Downloads\Images\pto5.jpeg)
